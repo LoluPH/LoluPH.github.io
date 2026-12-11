@@ -1,529 +1,131 @@
-<!-- Generated with Claude -->
-
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Peace Isaac — Data & Analytics Leader</title>
-    <meta
-      name="description"
-      content="15+ years in data and technology across energy, financial services, and government. Completing McGill's Master of Management Analytics, Class of 2027."
-    />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peace Isaac | Data &amp; AI consultant, responsible AI and governance</title>
+<meta name="description" content="Peace Isaac, Data and AI consultant in Montreal, specializing in responsible AI and governance. I frame the problem, shape what gets built, and gate it so it's accountable.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #14231f; --muted: #5f6b68; --accent: #1f6b5c; --amber: #c98a14;
+    --panel: #f2f6f4; --line: #dbe3e0; --bg: #f7f9f8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 "IBM Plex Sans", system-ui, sans-serif; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
 
-    <style>
-      /* ============================================================
-       DESIGN TOKENS
-       ============================================================ */
-      :root {
-        --color-bg: #f6f5f2;
-        --color-surface: #ffffff;
-        --color-border: #e2ded6;
-        --color-primary: #16283d; /* deep slate/navy */
-        --color-text: #1f2933;
-        --color-muted: #556370;
-        --color-accent: #9a4a12; /* warm accent — links & active states only */
-        --color-accent-contrast: #ffffff;
-        --radius: 6px;
-      }
+  .bar { border-bottom: 1px solid var(--line); background: #fff; }
+  .bar .wrap { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+  .bar .name { font: 700 17px "Space Grotesk", sans-serif; color: var(--ink); text-decoration: none; }
+  .bar nav { display: flex; gap: 20px; font-size: 14px; }
+  .bar nav a { color: var(--muted); text-decoration: none; }
+  .bar nav a:hover { color: var(--accent); }
 
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
+  main { padding: 28px 0 64px; }
+  img.card { display: block; width: 100%; height: auto; }
+  .links { margin: 14px 0 0; font-weight: 600; }
+  .links span { color: var(--line); margin: 0 8px; }
+  .under { margin: 10px 2px 28px; font-size: 14px; color: var(--muted); }
+  .under a { font-weight: 600; }
 
-      body {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-          Helvetica, Arial, sans-serif;
-        color: var(--color-text);
-        background: var(--color-bg);
-        line-height: 1.6;
-      }
+  h2 { font: 700 26px/1.2 "Space Grotesk", sans-serif; margin: 56px 0 16px; letter-spacing: -0.3px; }
+  .first { margin-top: 40px; }
 
-      .container {
-        max-width: 720px;
-        margin: 0 auto;
-        padding: 40px 20px;
-      }
+  .grid { display: grid; grid-template-columns: 220px 1fr; background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .grid > div { padding: 16px 20px; border-top: 1px solid var(--line); }
+  .grid > div:nth-child(-n+2) { border-top: 0; }
+  .grid .k { font-weight: 600; background: var(--panel); }
 
-      a {
-        color: var(--color-accent);
-      }
-      a:hover,
-      a:focus-visible {
-        text-decoration: none;
-      }
+  ul.bg { padding-left: 20px; margin: 0; }
+  ul.bg li { margin-bottom: 12px; }
 
-      h1,
-      h2,
-      h3,
-      h4 {
-        color: var(--color-primary);
-        line-height: 1.3;
-      }
+  .close { margin-top: 40px; padding: 24px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 28px; }
 
-      /* ---------- HEADER (name + tagline + location + links) ---------- */
-      header {
-        text-align: center;
-        margin-bottom: 30px;
-      }
+  @media (max-width: 640px) {
+    .bar nav { display: none; }
+    .grid { grid-template-columns: 1fr; }
+    .grid > div:nth-child(2) { border-top: 0; }
+    .grid .k { border-top: 1px solid var(--line); }
+    .grid .k:first-child { border-top: 0; }
+  }
+</style>
+</head>
+<body>
 
-      header h1 {
-        font-size: 28px;
-        margin-bottom: 6px;
-      }
+<header class="bar">
+  <div class="wrap">
+    <a class="name" href="#top">Peace Isaac</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a><a href="#how">How I work</a><a href="#background">Background</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
-      header .tagline {
-        font-size: 16px;
-        color: var(--color-muted);
-        margin-bottom: 4px;
-      }
+<main id="top" class="wrap">
 
-      header .location {
-        font-size: 14px;
-        color: var(--color-muted);
-        margin-bottom: 18px;
-      }
+  <img class="card" src="assets/hero.svg" width="840" height="276" alt="Peace Isaac. Data and AI consultant, responsible AI and governance. I frame the problem, shape what gets built, and gate it so it's accountable. Montreal, McGill MMA 2027, Gartner Peer Community Ambassador.">
+  <p class="links">
+    <a href="https://www.linkedin.com/in/peace-isaac/">LinkedIn</a><span>/</span><a href="mailto:peace.isaac@mail.mcgill.ca">Email</a><span>/</span><a href="https://github.com/LoluPH">GitHub</a>
+    <!-- Resume: add a PDF link here when ready -->
+  </p>
 
-      .profile-links {
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 8px 20px;
-      }
+  <h2 id="work" class="first">Work</h2>
 
-      .profile-links a {
-        font-size: 15px;
-        font-weight: 600;
-        padding: 6px 4px;
-        min-height: 44px;
-        display: inline-flex;
-        align-items: center;
-      }
+  <img class="card" src="assets/card-scope.svg" width="840" height="330" alt="01, Scope-AI-Thon, first place: Pediatric EDs fire sepsis alerts all day, so nurses click past them. I led our design thinking; a red-team review changed the question to which high-risk child no one has reassessed. Illustrative charge-nurse view.">
+  <p class="under">Design thinking, problem framing, responsible AI · first place, team of 6</p>
 
-      /* ---------- TABS ---------- */
-      .tabs {
-        display: flex;
-        justify-content: center;
-        gap: 10px;
-        margin-bottom: 24px;
-        flex-wrap: wrap;
-      }
+  <img class="card" src="assets/card-food.svg" width="840" height="330" loading="lazy" alt="02, Nigerian Food Vision: an off-the-shelf model called jollof rice meat loaf. My model: 93% on the test set, 80% on 35 outside photos, and all 7 outside errors held back at the strict setting.">
+  <p class="under"><a href="https://github.com/LoluPH/nigerian-food-vision">Code</a> · Python, PyTorch, transfer learning, bias testing · solo</p>
 
-      .tab-button {
-        padding: 10px 22px;
-        min-height: 44px;
-        border: 1px solid var(--color-border);
-        background: var(--color-surface);
-        color: var(--color-text);
-        cursor: pointer;
-        font-size: 15px;
-        border-radius: var(--radius);
-      }
+  <img class="card" src="assets/card-bios.svg" width="840" height="330" loading="lazy" alt="03, Who wrote this dating bio: 3,516 bios, 0.88 macro-F1, and 0.90 on one unseen AI against 0.84 on average. AI-polished bios stay close to the original (0.91); AI-generated ones do not (0.05).">
+  <p class="under">Python, NLP, scikit-learn, DistilBERT · coursework, team of 5</p>
 
-      .tab-button.active {
-        background: var(--color-accent);
-        color: var(--color-accent-contrast);
-        border-color: var(--color-accent);
-      }
+  <img class="card" src="assets/card-olist.svg" width="840" height="330" loading="lazy" alt="04, Late-delivery risk: nine services started with one command; in a drift test the alert fired and retraining started on its own, finishing in about a minute. My part: web app, dashboard and alerts.">
+  <p class="under"><a href="https://github.com/JustJay7/olist-late-delivery-mlops">Team repository</a> · Python, Flask, SQL, Grafana, Docker · coursework, team of 7</p>
 
-      /* ---------- TAB CONTENT ---------- */
-      .tab-content {
-        display: none;
-      }
-      .tab-content.active {
-        display: block;
-      }
+  <h2 id="how">How I work</h2>
+  <div class="grid">
+    <div class="k">Frame it before you build it.</div>
+    <div>At Scope-AI-Thon, a red-team review of our own first idea changed the question we answered.</div>
+    <div class="k">Test on someone else's data.</div>
+    <div>Food Vision scored 93% on its own test set and 80% on outside photos. The second number is the one to plan around.</div>
+    <div class="k">Gate it like production.</div>
+    <div>At Brookfield Renewable, no change reached production without peer review, business testing and sign-off under SOX. I apply the same discipline to AI.</div>
+    <div class="k">Say it in plain words.</div>
+    <div>The Olist web form gives operations staff the risk in plain words: "likely late, in the riskiest 10%".</div>
+  </div>
 
-      .panel {
-        background: var(--color-surface);
-        border: 1px solid var(--color-border);
-        border-radius: var(--radius);
-        padding: 24px;
-      }
+  <h2>In progress</h2>
+  <div class="grid">
+    <div class="k">AI Intake Gate</div>
+    <div><b>Solo.</b> An approval gate for AI use cases: intake, risk rating, review, and human sign-off with a decision record. Its first case will be the Olist model above.</div>
+    <div class="k">MMA capstone</div>
+    <div><b>Shaping the technical direction.</b> A retail AI recommendation capability with an industry client. The work stays with the client, so there is no code to share.</div>
+  </div>
 
-      .panel section + section {
-        margin-top: 32px;
-      }
+  <h2 id="background">Background</h2>
+  <ul class="bg">
+    <li><b>McGill University, Desautels:</b> Master of Management in Analytics (2026 to 2027)</li>
+    <li><b>Brookfield Renewable</b>, Gatineau (2022 to 2026): Coordinator, Technology Services and Data Analytics &amp; Integrations. Led the systems and applications workstream of Ontario's IESO Market Renewal Program through go-live, governed production change under SOX, cut a legacy support backlog by 55%, and coordinated a terabyte-scale Oracle-to-Azure migration while trading and settlement kept running.</li>
+    <li><b>Employment and Social Development Canada</b>, Gatineau (2021 to 2022): Program Consultant. Moved security clearance applications online, removing 30+ days from each processing cycle.</li>
+    <li><b>EDMS, Dentallytics</b>, Ottawa (2021): Technical Business Analyst. Automated data extraction from a week to minutes.</li>
+    <li><b>Earlier:</b> 10+ years in operations and technology across financial services and the public sector.</li>
+  </ul>
 
-      .panel h2 {
-        font-size: 20px;
-        margin-bottom: 12px;
-        padding-bottom: 8px;
-        border-bottom: 1px solid var(--color-border);
-      }
+  <h2>Toolkit</h2>
+  <img class="card" src="assets/toolkit.svg" width="840" height="190" loading="lazy" alt="Consulting and governance: problem framing, design thinking, change control (SOX), risk and audit readiness. AI and ML: Python, PyTorch, scikit-learn, NLP and DistilBERT. Data: SQL, Snowflake, BigQuery, Azure. Delivery and monitoring: Flask, Docker, Grafana, Claude Code.">
 
-      .panel p {
-        margin-bottom: 12px;
-      }
-      .panel p:last-child {
-        margin-bottom: 0;
-      }
+  <div class="close" id="contact">
+    Open to data and AI consulting, AI strategy, and responsible AI and governance roles, from summer 2027. Reach me on <a href="https://www.linkedin.com/in/peace-isaac/">LinkedIn</a> or by <a href="mailto:peace.isaac@mail.mcgill.ca">email</a>.
+  </div>
 
-      /* ---------- EXPERIENCE ---------- */
-      .experience-entry + .experience-entry {
-        margin-top: 24px;
-      }
-
-      .experience-entry h3 {
-        font-size: 17px;
-      }
-
-      .entry-meta {
-        font-size: 14px;
-        color: var(--color-muted);
-        margin-bottom: 12px;
-      }
-
-      .role + .role {
-        margin-top: 16px;
-      }
-
-      .role h4 {
-        font-size: 15px;
-        margin-bottom: 6px;
-      }
-
-      .role-dates {
-        color: var(--color-muted);
-        font-weight: normal;
-        font-size: 14px;
-      }
-
-      .role ul {
-        padding-left: 20px;
-      }
-
-      .role li + li {
-        margin-top: 6px;
-      }
-
-      .earlier-career {
-        margin-top: 20px;
-        font-size: 14px;
-        color: var(--color-muted);
-      }
-
-      .skills-list {
-        list-style: none;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-      }
-
-      .skills-list li {
-        background: var(--color-bg);
-        border: 1px solid var(--color-border);
-        border-radius: var(--radius);
-        padding: 6px 12px;
-        font-size: 14px;
-      }
-
-      /* ---------- PROJECT CARDS (1 x 3 grid) ---------- */
-      .cards {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 16px;
-      }
-
-      .card {
-        border: 1px solid var(--color-border);
-        border-radius: var(--radius);
-        overflow: hidden;
-        background: var(--color-surface);
-      }
-
-      /* Empty space for project photo */
-      .card-photo {
-        height: 120px;
-        background: #ddd;
-        border-bottom: 1px dashed #aaa;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: #888;
-        font-size: 12px;
-      }
-
-      .card-text {
-        padding: 14px;
-      }
-      .card-text h3 {
-        font-size: 16px;
-        margin-bottom: 6px;
-      }
-      .card-text p {
-        font-size: 14px;
-        color: var(--color-muted);
-      }
-
-      /* ---------- MOBILE ---------- */
-      @media (max-width: 640px) {
-        .cards {
-          grid-template-columns: 1fr;
-        }
-      }
-
-      @media (max-width: 400px) {
-        .container {
-          padding: 28px 16px;
-        }
-        .tabs {
-          gap: 8px;
-        }
-        .tab-button {
-          padding: 10px 16px;
-        }
-      }
-    </style>
-  </head>
-
-  <body>
-    <div class="container">
-      <!-- ============================================================
-         HEADER: name, tagline, location, profile links
-         ============================================================ -->
-      <header>
-        <h1>Peace Isaac</h1>
-        <p class="tagline">
-          Data & Analytics · AI Adoption · AI Governance · Python · SQL
-        </p>
-        <p class="location">Montreal, QC</p>
-
-        <nav class="profile-links" aria-label="Profile links">
-          <a
-            href="https://www.linkedin.com/in/peace-isaac/"
-            aria-label="Peace Isaac's LinkedIn profile"
-            >LinkedIn</a
-          >
-          <a
-            href="https://github.com/LoluPH"
-            aria-label="Peace Isaac's GitHub profile"
-            >GitHub</a
-          >
-        </nav>
-      </header>
-
-      <!-- ============================================================
-         TABS
-         ============================================================ -->
-      <div class="tabs">
-        <button class="tab-button active" onclick="showTab('about')">
-          About Me
-        </button>
-        <button class="tab-button" onclick="showTab('projects')">
-          Projects
-        </button>
-      </div>
-
-      <!-- ---------- TAB 1: ABOUT ME ---------- -->
-      <div id="about" class="tab-content active">
-        <div class="panel">
-          <section>
-            <h2>About Me</h2>
-            <p>
-              15+ years in data and technology, including five in Canada
-              across the energy sector and the federal public service. I'm
-              now completing a Master of Management Analytics at McGill - (Class
-              of 2027), developing my technical expertise in data science & analytics.
-              What I care about is making AI work inside real
-              organizations: from successful pilots to systems that
-              scale, that people trust, and that hold up under scrutiny.
-            </p>
-          </section>
-
-          <section>
-            <h2>Career Goals</h2>
-            <p>
-              To work at the intersection of building AI and governing it —
-              architecting and scaling AI solutions, driving adoption across
-              organizations, and translating messy business workflows into
-              requirements engineering teams can actually deliver against.
-              Longer term, I'm working toward a leadership role in Data Governance
-              and Responsible AI.
-            </p>
-          </section>
-
-          <section>
-            <h2>Experience</h2>
-
-            <article class="experience-entry">
-              <h3>Brookfield Renewable</h3>
-              <p class="entry-meta">Gatineau, QC · Oct 2022 – Jan 2026</p>
-
-              <div class="role">
-                <h4>
-                  Coordinator, Technology Services
-                  <span class="role-dates">(Mar 2024 – Jan 2026)</span>
-                </h4>
-                <ul>
-                  <li>
-                    Led the migration of terabyte-scale historical energy
-                    data from legacy Oracle systems to a modern data
-                    platform, transitioning 50+ power users across trading
-                    departments with zero downtime during critical trading
-                    hours.
-                  </li>
-                  <li>
-                    Restructured executive stakeholder engagement by
-                    establishing three functional alignment groups,
-                    streamlining the requirements process behind real-time
-                    supervisory reporting.
-                  </li>
-                  <li>
-                    Delivered the 2025 CAPEX roadmap, including a database
-                    vendor transition and root-cause resolution of
-                    hardware-level infrastructure failures.
-                  </li>
-                </ul>
-              </div>
-
-              <div class="role">
-                <h4>
-                  Coordinator, Data Analytics & Integration
-                  <span class="role-dates">(Oct 2022 – Mar 2024)</span>
-                </h4>
-                <ul>
-                  <li>
-                    Led IT workstreams for the multi-year IESO Market Renewal
-                    Program, preparing systems for an enterprise-wide energy
-                    market transition.
-                  </li>
-                  <li>
-                    Cut a legacy support backlog by 55% and halved response
-                    times within 90 days.
-                  </li>
-                  <li>
-                    Built a cross-functional alignment framework adopted as a
-                    departmental standard.
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <article class="experience-entry">
-              <h3>Employment and Social Development Canada (ESDC)</h3>
-              <p class="entry-meta">Gatineau, QC · Oct 2021 – Oct 2022</p>
-
-              <div class="role">
-                <h4>Program Consultant, Digital Workplace Taskforce</h4>
-                <ul>
-                  <li>
-                    Developed a validated data-entry system for security
-                    clearance applications, removing 30+ days from each
-                    processing cycle.
-                  </li>
-                  <li>
-                    Translated business needs into technical requirements
-                    for five priority digitization projects in an Agile
-                    delivery model.
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <article class="experience-entry">
-              <h3>EDMS | Dentallytics</h3>
-              <p class="entry-meta">Ottawa, ON · Jan 2021 – Oct 2021</p>
-
-              <div class="role">
-                <h4>Technical Business Analyst</h4>
-                <ul>
-                  <li>
-                    Automated high-volume data extraction using C# and
-                    regular expressions, reducing processing time from one
-                    week to a few minutes.
-                  </li>
-                  <li>
-                    Developed checks to ensure the harmonization of
-                    third-party datasets into the enterprise data warehouse.
-                  </li>
-                  <li>
-                    Translated dental service organization requirements into
-                    specifications for clinic-level financial analytics
-                    tools.
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <p class="earlier-career">
-              Earlier career: 10+ years in operations and technology roles across
-              financial services and the public sector.
-            </p>
-          </section>
-
-          <section>
-            <h2>Skills</h2>
-            <ul class="skills-list">
-              <li>Python</li>
-              <li>SQL</li>
-              <li>Cloud AI Platforms (Microsoft Azure, AWS)</li>
-              <li>Data Governance</li>
-              <li>Stakeholder Translation</li>
-              <li>IT Operations Management</li>
-              <li>Change Management</li>
-            </ul>
-          </section>
-        </div>
-      </div>
-
-      <!-- ---------- TAB 2: PROJECTS ---------- -->
-      <div id="projects" class="tab-content">
-        <div class="panel">
-          <section>
-            <h2>Projects</h2>
-            <div class="cards">
-              <!-- CARD 1 -->
-              <div class="card">
-                <div class="card-photo">Project Image</div>
-                <div class="card-text">
-                  <h3>Coming soon — MMA capstone</h3>
-                  <p>Details to follow as coursework produces them.</p>
-                </div>
-              </div>
-
-              <!-- CARD 2 -->
-              <div class="card">
-                <div class="card-photo">Project Image</div>
-                <div class="card-text">
-                  <h3>Coming soon</h3>
-                  <p>Details to follow as coursework produces them.</p>
-                </div>
-              </div>
-
-              <!-- CARD 3 -->
-              <div class="card">
-                <div class="card-photo">Project Image</div>
-                <div class="card-text">
-                  <h3>Coming soon</h3>
-                  <p>Details to follow as coursework produces them.</p>
-                </div>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </div>
-
-    <!-- ============================================================
-       SIMPLE TAB SWITCHING SCRIPT
-       ============================================================ -->
-    <script>
-      function showTab(id) {
-        // hide all tab contents
-        document.querySelectorAll(".tab-content").forEach(function (el) {
-          el.classList.remove("active");
-        });
-        // remove active state from all buttons
-        document.querySelectorAll(".tab-button").forEach(function (btn) {
-          btn.classList.remove("active");
-        });
-        // show the selected tab + highlight the clicked button
-        document.getElementById(id).classList.add("active");
-        event.target.classList.add("active");
-      }
-    </script>
-  </body>
+  <footer>Peace Isaac, Montreal. Last updated December 2026.</footer>
+</main>
+</body>
 </html>
